@@ -1,3 +1,30 @@
+# Node
+node_modules/
+
+# Composer / PHP
+vendor/
+composer.lock
+
+# Environment
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Logs and databases
+*.log
+*.sql
+
+# Python cache (if present)
+__pycache__/
+*.pyc
+
+# Build artifacts
+dist/
+build/
 # Python
 __pycache__/
 *.py[cod]
