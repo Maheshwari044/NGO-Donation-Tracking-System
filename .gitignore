@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+venv.bak/
+
+# Environment files
+.env
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Database dumps
+*.sql
+
+# Uploads and runtime files
+uploads/
+tmp/
+
+# Logs
+.log
